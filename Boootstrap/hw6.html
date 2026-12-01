@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bakery</title>
+      <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+</head>
+<body>
+    <div class="container mt-4 mb-4">
+    <form  action="">
+        <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" name="ename" id="name" class="form-control rounded-pill" placeholder="Enter User Name">
+        <label for="email">Email:</label>
+        <input type="email" class="form-control rounded-pill" id="email" name="email" placeholder="Enter Email">
+        <label for="text">Feedback:</label>
+        <textarea name="text" id="text" class="form-control rounded"></textarea>
+        
+        <label for="select">Choose the type to order </label>
+        <select name="select" id="select" class="form-control">
+            <option value="Cake">Cake</option>
+            <option value="Cookies">Cookies</option>
+            <option value="Pastries">Pastries</option>
+        </select>
+        <label for="">Preferred Contact Method:</label><br>
+        <div class="form-check-inline">
+  <label class="form-check-label">
+    <input type="radio" class="form-check-input "name="satis">Email
+  </label>
+</div>
+<div class="form-check-inline">
+  <label class="form-check-label">
+    <input type="radio" class="form-check-input"name="satis" >Phone
+  </label>
+</div> <br> 
+<div class="form-group">
+                    <label for="satisfaction">
+                        Satisfaction Level (1-10):
+                    </label>
+                    <input type="range" id="satisfaction"
+                           name="satisfaction"
+                           class="form-control-range "
+                           min="1" max="10" value="5">
+                           <small class="float-left">1</small>
+    <small class="float-right">10</small>
+
+    <div class="clearfix"></div>
+  
+                </div>
+
+
+<button type="submit" class="btn btn-primary">
+            Submit Feedback
+        </button>
+    </div>
+    </form>
+    </div>
+</body>
+</html>

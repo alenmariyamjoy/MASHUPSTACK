@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="rice"></p>
+    <p id="sugar"></p>
+    <p id="wheat"></p>
+    <script>
+        var itemRice = "The cost of rice is = ";
+        var itemSugar = "The cost of rice is = ";
+        var iteamWheat = "The cost of rice is = " ;
+        var priceRice = 58;
+        var priceSugar = 50;
+        var priceWheat = 60;
+        var quantityRice = 5;
+        var quantitySugar = 2;
+        var quantityWheat = 3;
+        document.getElementById("rice").innerHTML = itemRice + (priceRice*quantityRice);
+        document.getElementById("sugar").innerHTML = itemSugar + (priceSugar*quantitySugar);
+        document.getElementById("wheat").innerHTML = iteamWheat + (priceWheat*quantityWheat);
+        console.log(itemRice + (priceRice*quantityRice));
+        console.log(itemSugar + (priceSugar*quantitySugar));
+        console.log(iteamWheat + (priceWheat*quantityWheat));
+    </script>
+</body>
+</html>

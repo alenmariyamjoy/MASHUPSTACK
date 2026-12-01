@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="sum"></p>
+    <p id="sum_1"></p>
+    <script>
+        var numberOfItemsSoldTshirt = 5;
+        var numberOfItemsSoldCaps = 3;
+        var priceOfEachItemTshirt = 400;
+        var priceOfEachItemCaps = 150;
+        document.getElementById("sum").innerHTML = "Total earning from the sales is = " + ((numberOfItemsSoldTshirt * priceOfEachItemTshirt) + (numberOfItemsSoldCaps * priceOfEachItemCaps));
+        priceOfEachItemTshirt = 450;
+        document.getElementById("sum_1").innerHTML = "Updated total earning from the sales is = " + ((numberOfItemsSoldTshirt * priceOfEachItemTshirt) + (numberOfItemsSoldCaps * priceOfEachItemCaps));
+    </script>
+</body>
+</html>
