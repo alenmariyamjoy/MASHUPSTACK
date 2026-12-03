@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>string</h1>
+    <p id="lower"></p>
+    <p id="space"></p>
+    
+    <button onclick="myFunction()">Try it</button>
+    <script>
+        function myFunction(){
+        let feedback = "   I loved the FOOD and the service!   ";
+        let actual = document.getElementById("lower").innerText =
+    feedback.trim()
+       let arr = actual.split(" ")
+        let i;
+        let final = "";
+         for(i=0;i<arr.length;i++)  {
+        final += arr[i] + "\n";
+      }
+        document.getElementById("space").innerText =
+    `\n${feedback.toLowerCase()}
+    \n${feedback.replace(/food/i,"ambience")}
+    \n${feedback.search("service")}
+    \n${final}`;
+
+        }
+    </script>
+</body>
+</html>

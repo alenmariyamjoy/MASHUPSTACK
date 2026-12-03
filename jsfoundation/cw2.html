@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="pr"></p>
+    <p id="details"></p>
+    <script>
+        function printBookSummary(bookobj){
+            document.getElementById("details").innerHTML = bookobj.getSummary()
+        }
+
+        let book = {
+            title:'The Alchemist',
+            author:'Paulo Coelho',
+            year: 1988,
+        
+        getSummary: function() {return "The book 'The Alchemist' was written by Paulo Coelho in 1988."}
+        
+        }
+        
+        
+        printBookSummary(book);
+        
+
+    </script>
+</body>
+</html>

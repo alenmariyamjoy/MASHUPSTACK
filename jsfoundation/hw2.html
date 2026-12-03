@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="con"></p>
+    <script>
+        function printContactInfo(contact){
+            document.getElementById("con").innerHTML += (contact.getInfo() + "<br>");
+        }
+        let contact1 = {
+            name: "vihan",
+            phone: 9672301547,
+            email: "vihan@gmail.com",
+
+            getInfo : function() {return "The name is "+this.name+" the phone number is "+ this.phone +" and email is "+this.email}
+        };
+        let contact2 = {
+            name: "sana",
+            phone: 8452014895,
+            email: "sana@gmail.com",
+
+             getInfo : function() {return "The name is "+this.name+" the phone number is "+ this.phone +" and email is "+this.email}
+        }
+        printContactInfo(contact1);
+        printContactInfo(contact2);
+        
+    </script>
+</body>
+</html>
