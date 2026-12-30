@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h2>All Student Names</h2>
+    <p id="names"></p>
+
+    <h2>Students Scoring More Than 60</h2>
+    <p id="above60"></p>
+
+    <h2>Total Score</h2>
+    <p id="total"></p>
+
+    <h2>All Students Passed?</h2>
+    <p id="passed"></p>
+
+    <h2>Any Student Scored More Than 90?</h2>
+    <p id="topper"></p>
+
+    <h2>Students Sorted by Score (Descending)</h2>
+    <p id="sorted"></p>
+
+    <script>
+
+        let students = [
+            { name: "Anu", score: 85 },
+            { name: "John", score: 45 },
+            { name: "Anu", score: 95 },
+            { name: "David", score: 30 },
+            { name: "Sara", score: 70 }
+        ];
+
+        let names = students.map(student => student.name);
+
+        document.getElementById("names").innerHTML = names.join(", ");
+
+
+        let above60 = students
+            .filter(student => student.score > 60)
+            .map(student => student.name);
+
+        document.getElementById("above60").innerHTML = above60.join(", ");
+
+
+        let total = students.reduce((sum, student) => sum + student.score, 0);
+
+        document.getElementById("total").innerHTML = total;
+
+
+        let passed = students.every(student => student.score > 35);
+
+        document.getElementById("passed").innerHTML = passed;
+
+        let topper = students.some(student => student.score > 90);
+
+        document.getElementById("topper").innerHTML = topper;
+
+        let sorted = [...students].sort((a, b) => b.score - a.score);
+
+        document.getElementById("sorted").innerHTML =
+            sorted.map(student => student.name + " - " + student.score).join("<br>");
+
+    </script>
+
+</body>
+</html>

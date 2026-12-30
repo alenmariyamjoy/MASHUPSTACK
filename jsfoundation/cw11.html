@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+class Book {
+
+    constructor(title, author, price) {
+        this.title = title;
+        this.author = author;
+        this.price = price;
+    }
+
+    // Getter methods
+    getTitle() {
+        return this.title;
+    }
+
+    getAuthor() {
+        return this.author;
+    }
+
+    // Setter method
+    setPrice(newPrice) {
+        if (typeof newPrice === "number" && newPrice > 0) {
+            this.price = newPrice;
+        } else {
+            console.log("Invalid price");
+        }
+    }
+}
+
+// Create an object
+let book1 = new Book("JavaScript Basics", "John", 500);
+
+// Try updating the price
+book1.setPrice(800);    // Valid
+book1.setPrice(-100);   // Invalid
+book1.setPrice("300");  // Invalid
+
+// Print final details
+console.log("Title:", book1.getTitle());
+console.log("Author:", book1.getAuthor());
+console.log("Price:", book1.price);
+</script>
+</body>
+</html>

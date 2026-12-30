@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="fs"></p>
+    <p id="sc"></p>
+    <p id="th"></p>
+    <script>
+        let num1 = Number(prompt("Enter the first number : "));
+        let num2 = Number(prompt("Enter the second number : "));
+        let num3 = Number(prompt("Enter the third number : "));
+        if (num1>num2&&num1>num3) {
+            document.getElementById("fs").innerHTML = "The first number is largest"+num1;
+        } else if(num2>num1&&num2>num3){
+            document.getElementById("sc").innerHTML = "The second number is largest"+num2;
+        }else{
+            document.getElementById("th").innerHTML = "The third number is largest"+num3;
+        }
+    </script>
+</body>
+</html>

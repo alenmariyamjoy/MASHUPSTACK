@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <p id="diff"></p>
+    <p id="sqrot"></p>
+    <p id="con"></p>
+    <p id="mul"></p>
+
+    <button onclick="statistic()">click here</button>
+    <script>
+        function statistic(){
+        let userScore = Number("75")
+        let num = Math.floor(Math.random()*100)+1
+        let result = num - userScore ;
+        document.getElementById("diff").innerHTML = result;
+        let sqroot = Math.round(Math.sqrt(userScore));
+         document.getElementById("sqrot").innerHTML = sqroot;
+        let picon = Math.PI;
+         document.getElementById("con").innerHTML = picon;
+        let imp = (parseInt("50"))*2;
+         document.getElementById("mul").innerHTML = imp;
+        }
+
+       
+    </script>
+    
+</body>
+</html>

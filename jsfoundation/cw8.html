@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let code1 = "1";
+        let code1Price = 30;
+        let code2 = "2";
+        let code2Price = 10;
+        let code3 ="3";
+        let code3Price = 50;
+        let code ;
+        let quantity;
+        let result1 = 0;
+        let result2 = 0;
+        let result3 = 0;
+        let totalBill;
+        loop1:
+        for(let i=0;i<=4;i++) {
+            code = prompt(`Enter the product codevalue: `);
+
+            if (code != code1 && code != code2 && code != code3) {  
+            continue loop1;
+        }
+            
+            quantity = Number(prompt(`Enter the quantity: `));
+        
+
+        switch (code) {
+            case "1":
+                result1 += code1Price * quantity
+                break;
+                case "2":
+                result2 +=  code2Price * quantity
+                break;
+                case "3":
+                result3 += code3Price * quantity
+                break;
+        
+            default:
+                console.log(`invalid`);
+                break;
+        }
+        
+    }
+        console.log(`${result1} value of apple`);
+         console.log(`${result2} value of banana`);
+         console.log(`${result3} value of mango`);
+        
+      totalBill = result1 + result2 + result3;
+
+        if (totalBill>100) {
+            console.log(`high purchase`);
+        } else {
+            console.log(`normal purchase`);
+        }
+    
+
+    </script>
+</body>
+</html>

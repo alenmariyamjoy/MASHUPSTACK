@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <textarea name="comment" id="comment" oninput="words()"></textarea>
+    <button onclick="chng()">click here</button>
+    <script>
+      
+      let relt = document.getElementById('comment')
+        function words() {
+            
+        
+         let isinside = /bad|ugly|stupid/ig.test(relt.value);
+        console.log("is word inside "+isinside);
+        }
+
+        function chng() {
+            
+        
+        var val = relt.value;
+        let change = val.replace(/bad|ugly|stupid/ig,"***")
+        console.log("the change sentence "+change);
+        number();
+        }
+        function number() {
+            
+        
+        var val = relt.value;
+        let no = val.match(/\d/ig)
+        let count = no ? no.length : 0;
+        console.log("count of number "+count);
+        let wor = val.match(/\b[A-Z]/g)
+        let cou = wor ? wor.length : 0
+        console.log("count of words "+cou);
+        
+        }
+        
+    </script>
+</body>
+</html>

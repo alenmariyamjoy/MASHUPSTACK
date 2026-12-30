@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let root1,root2;
+        let a = Number(prompt("Enter number a : "));
+        let b = Number(prompt("Enter number b : "));
+        let c = Number(prompt("Enter number c : "));
+        let value = b*b-4*a*c;
+        if(value>0){
+            root1 = (-b+Math.sqrt(value))/(2*a);
+            root2 = (-b-Math.sqrt(value))/(2*a);
+            console.log(`The roots of quadratic equation is ${root1} and ${root2}`);
+            
+        }else if(value==0){
+            root1 = root2 = -b/(2*a);
+            console.log(`The roots of quadratic equation is ${root1} and ${root2}`);
+            
+        }else{
+            let realpart = (-b/(2*a)).toFixed(2);
+            let imgpart = (math.sqrt(-value)/(2*a)).toFixed(2);
+            console.log(`The roots of quadratic equation is ${realpart}-${imgpart}i and ${realpart}+${imgpart}i`);
+        }
+    </script>
+</body>
+</html>

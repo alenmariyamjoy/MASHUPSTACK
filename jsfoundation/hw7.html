@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Reminder</title>
+</head>
+<body>
+
+    <h2>Event Reminder</h2>
+
+    <label>Enter a past date:</label>
+    <input type="date" id="pastDate">
+
+    <button onclick="checkDate()">Check Date</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function checkDate() {
+
+            let input = document.getElementById("pastDate").value;
+
+            let date = new Date(input);
+
+            let year = date.getUTCFullYear();
+            let month = date.toLocaleString("en-US", {
+                month: "long",
+                timeZone: "UTC"
+            });
+            let day = date.getUTCDate();
+
+            let today = new Date();
+
+            let years = today.getFullYear() - year;
+
+            if (
+                today.getMonth() < date.getUTCMonth() ||
+                (today.getMonth() === date.getUTCMonth() &&
+                 today.getDate() < day)
+            ) {
+                years--;
+            }
+
+            let message = years >= 1
+                ? "It has been more than a year since that date."
+                : "It has been less than a year since that date.";
+
+            document.getElementById("result").innerHTML =
+                `Year: ${year}<br>
+                 Month: ${month}<br>
+                 Day: ${day}<br>
+                 Full years passed: ${years}<br>
+                 ${message}`;
+        }
+
+    </script>
+
+</body>
+</html>

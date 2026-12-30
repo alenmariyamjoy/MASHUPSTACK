@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Birthday Tracker</title>
+</head>
+<body>
+
+    <h2>Birthday Details</h2>
+    <p id="result"></p>
+
+    <script>
+
+        let friend = {
+            name: "John",
+            birthDate: "1999-07-05"
+        };
+
+        function getBirthdayDetails(friend) {
+
+            let date = new Date(friend.birthDate);
+
+            let year = date.getFullYear();
+            let month = date.toLocaleString("en-US", { month: "long", timeZone: "UTC" });
+            let day = date.getUTCDate();
+
+            let today = new Date();
+
+            let age = today.getFullYear() - year;
+
+            if (
+                today.getMonth() + 1 < date.getUTCMonth() + 1 ||
+                (today.getMonth() + 1 === date.getUTCMonth() + 1 &&
+                 today.getDate() < day)
+            ) {
+                age--;
+            }
+
+            document.getElementById("result").innerHTML =
+                `${friend.name} was born on ${day} ${month}, ${year} and is ${age} years old.`;
+        }
+
+        getBirthdayDetails(friend);
+
+    </script>
+
+</body>
+</html>

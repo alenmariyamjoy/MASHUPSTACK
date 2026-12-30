@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  
+
+    <button onclick="checkAccess()">Check Access</button>
+    <p id="result"></p>
+
+    <script>
+
+        
+        let user = {
+            name: "Manu",
+            age: 27,
+            isAdmin: true
+        };
+
+        function checkAccess() {
+
+            let access = user.age >= 18 && user.isAdmin;
+
+            document.getElementById("result").innerHTML =
+                access ? "Access Granted" : "Access Denied";
+s
+            console.log("Age exists:", "age" in user);
+
+            delete user.age;
+
+            console.log(user);
+        }
+
+    </script>
+
+
+</body>
+</html>

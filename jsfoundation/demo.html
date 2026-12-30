@@ -6,10 +6,33 @@
     <title>Document</title>
 </head>
 <body>
+    
+    <!-- <p id="ran"></p>
     <p id="pers"></p>
+    <p id="demo"></p>
+    <button onclick="mathRondomObject()">Click Me</button> 
+      <button onclick="minmaxrandom(1,10)">Click Me</button>
+       <button onclick="element(1,10)">Click Me</button> -->
+
+       <input type="text" id="sample" onfocus="hii()" onblur="hii()" oninput="hii()">
+       <p id="rslt"></p>
+       <button id="btn" >click</button>
     <script>
+        function hii(){
+            let val = document.getElementById("sample").value
+            document.getElementById("rslt").innerHTML=val
+            
+        }
+       
+
+        function jiii(){
+            console.log("testing");
+            
+        }
+
+        document.getElementById('btn').addEventListener('click', jiii)
         
-        function personalDetails(name,age,collegeName,year) {
+       /* function personalDetails(name,age,collegeName,year) {
             return("My name is "+ name + " i am "+ age +" years old"+" graduated from "+ collegeName +" in "+year);
            // console.log("My name is "+ name + " i am "+ age +" years old"+" graduated from "+ collegeName +" in "+year);
            
@@ -19,6 +42,101 @@
         //personalDetails("navami" ,27 ,"mes college",2021 )
         let personal = personalDetails("Alen", 22 ,"college pathanapuram", 2026)
         document.getElementById("pers").innerHTML = ("my personal details is "+ personal)
+    }*/
+
+//         function mathRondomObject(){
+//           return document.getElementById("ran").innerHTML  = Math.floor(Math.random()*100);
+//         }
+
+//         function minmaxrandom(min,max){
+//             return  document.getElementById("pers").innerHTML  = Math.floor(Math.random()*(max - min +1))+min   ;
+//         }
+
+//         function element(){
+//         document.getElementById("demo").innerHTML =
+//             Math.floor(Math.random() * 100);
+//         }
+
+//         var x = 5;
+// var y = 3;
+
+// console.log('x + y = ', x + y); // addition
+
+// console.log('x - y = ', x - y); // subtraction
+
+// console.log('x * y = ', x * y); // multiplication
+
+// console.log('x / y = ', x / y); // division
+
+// console.log('x % y = ', x % y); // remainder
+
+// console.log('x ** y = ', x ** y); // exponentiation 
+
+// var s = 5;
+
+// // The variable x gets printed out first and then its value is incremented.
+// console.log(s++)
+// console.log(s)
+// // The value of the variable is incremented first and then only it gets printed.
+// console.log(++s)
+
+// // The variable x gets printed out first and then its value is decremented.
+// console.log(s--)
+
+// // The value of the variable is decremented first and then only it gets printed.
+// console.log(--s)
+
+// var k =3 ;
+// console.log(k += 5)
+
+// var w = 5;
+// var m = 3;
+
+// console.log('x += 5 is same as x = x + 5 = ', w += 5); // addition
+
+// console.log('x -= 5 is same as x = x - 3 = ', w -= 3); // subtraction
+
+// console.log('x *= 5 is same as x = x * 5 = ', w *= 5); // multiplication
+
+// console.log('x /= 5 is same as x = x / 2 = ', w /= 2); // division
+
+// console.log('x %= 5 is same as x = x % 4 = ', w %= 4); // remainder
+
+// console.log('x **= 5 is same as x = x ** 9 = ', w **= 9); // exponential
+
+
+
+// console.log(5 > 3) //true
+
+// console.log(3 < 5) // true
+
+// console.log(5 >= 5) // true
+
+// console.log(4 <= 5) // true
+
+// console.log(2 == 2); // true
+
+// console.log(2 == '2'); // true
+
+// // not equal operator
+
+// console.log(3 != 2); // true
+
+// console.log('hello' != 'Hello'); // true
+
+// // strict equal operator
+
+// console.log(2 === 2); // true
+
+// console.log(2 === '2'); // false
+
+// // strict not equal operator
+
+// console.log(2 !== 2); // false
+
+// console.log(2 !== '2'); // true
+        
+
     </script>
 </body>
 </html>

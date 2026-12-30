@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let str = "this is a laptop thiy";
+        // let searchWord = "this";
+
+        // let words = str.split(" ");
+
+        // for (let word of words) {
+
+        //     if (word !== searchWord && word.startsWith("thi")) {
+        //         console.log("Mismatch:", word);
+        //     }
+
+        // }
+
+
+let str = "this is a laptop thiy";
+let searchWord = "this";
+
+let words = str.split(" ");
+
+function checkMismatch(word, search) {
+
+    if (word === search) {
+        return false;
+    }
+
+    if (Math.abs(word.length - search.length) > 1) {
+        return false;
+    }
+
+    let count = 0;
+
+    for (let i = 0; i < word.length; i++) {
+
+        if (word[i] !== search[i]) {
+            count++;
+        }
+
+    }
+
+    return count === 1;
+}
+
+for (let word of words) {
+
+    if (checkMismatch(word, searchWord)) {
+        console.log("Mismatch:", word);
+    }
+
+}
+
+
+        let str1 = "i love javascript";
+
+        let words1 = str1.split(" ");
+        let longest = "";
+
+        for (let word of words1) {
+
+            if (word.length > longest.length) {
+                longest = word;
+            }
+
+        }
+
+        console.log(longest);
+
+
+    </script>
+</body> 
+</html>

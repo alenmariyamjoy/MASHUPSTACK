@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        let array1 = [2,5,8,3]
+        let a;
+        let b;
+        let temp;
+        let i ;
+        for (i = 0; i < array1.length/2; i++) {
+            a = array1[i];
+            b = array1[array1.length-1-i];
+
+            temp = a;
+            array1[i] = b;
+            array1[array1.length-1-i] = temp
+            
+        }
+        console.log(array1);
+        
+       let array1 = [2, 5, 8, 3];
+
+let i = 0;
+let a;
+let b;
+let temp;
+
+while (i < array1.length / 2) {
+
+    a = array1[i];
+    b = array1[array1.length - 1 - i];
+
+    temp = a;
+    array1[i] = b;
+    array1[array1.length - 1 - i] = temp;
+
+    i++;
+}
+
+console.log(array1);
+
+        let arr = [2, 0, 4, 0, 5, 6];
+
+let result = [];
+let count = 0;
+
+for (let i = 0; i < arr.length; i++) {
+
+    if (arr[i] !== 0) {
+        result.push(arr[i]);
+    }
+    else {
+        count++;
+    }
+}
+
+for (let i = 0; i < count; i++) {
+    result.push(0);
+}
+
+document.write(result);
+
+let arr = [10, 5, 25, 3, 15];
+
+let largest = arr[0];
+let smallest = arr[0];
+
+for (let i = 1; i < arr.length; i++) {
+
+    if (arr[i] > largest) {
+        largest = arr[i];
+    }
+
+    if (arr[i] < smallest) {
+        smallest = arr[i];
+    }
+}
+
+document.write("Largest: " + largest + "<br>");
+document.write("Smallest: " + smallest);
+
+let str = "madam";
+let rev = "";
+
+for (let i = str.length - 1; i >= 0; i--) {
+    rev = rev + str[i];
+}
+
+if (str === rev) {
+    document.write("Palindrome");
+}
+else {
+    document.write("Not a Palindrome");
+}
+
+    </script>
+</body>
+</html>

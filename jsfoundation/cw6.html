@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Listing</title>
+</head>
+<body>
+
+    <h2>All Products</h2>
+    <p id="all"></p>
+
+    <h2>Products with Price Greater Than 50</h2>
+    <p id="filter"></p>
+
+    <h2>Updated Product List</h2>
+    <p id="updated"></p>
+
+    <script>
+
+        let products = ["Apple", "Banana", "Orange"];
+        let prices = [50, 30, 70];
+
+        let productList = products.map((product, index) => {
+            return `Product: ${product} - Price: ${prices[index]}`;
+        });
+
+        for (let item of productList) {
+            document.getElementById("all").innerHTML += item + "<br>";
+        }
+
+        let filteredProducts = productList.filter((item, index) => {
+            return prices[index] > 50;
+        });
+
+        document.getElementById("filter").innerHTML =
+            filteredProducts.join("<br>");
+
+        products.push("Watermelon");
+        prices.push(80);
+
+        let updatedList = products.map((product, index) => {
+            return `Product: ${product} - Price: ${prices[index]}`;
+        });
+
+        document.getElementById("updated").innerHTML =
+            updatedList.join("<br>");
+
+    </script>
+
+</body>
+</html>

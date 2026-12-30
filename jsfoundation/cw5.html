@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   /* button< onclick="check()" id="res">click</button>*/
+    <button onclick="checkReturn()">Check Return</button>
+    <p id="result"></p>
+
+    <script>
+        
+       /* let order = {
+            itemName : 'headphone', 
+            isDelivered : true, 
+            daysSinceDelivery : 5,
+        }
+        let del =  ((isDelivered == true)? "The item has been delivered":"The item isn't delivered")
+        let days = ((daysSinceDelivery <= 7)? "The item was delivered within the last 7 days":"The item was not delivered within the last 7 days")
+            
+           function check(){
+           let final = ((del==true)&&(day==true));
+           console.log((final==true)? "Eligible for Return":"Eligible for Return"); 
+           }*/
+        
+              let order = {
+            itemName: "Headphone",
+            isDelivered: true,
+            daysSinceDelivery: 5
+        };
+
+        function checkReturn() {
+
+            let eligible = order.isDelivered && order.daysSinceDelivery <= 7;
+
+          
+            document.getElementById("result").innerHTML =
+                eligible ? "Eligible for Return" : "Return Period Expired";
+
+            
+            console.log("itemName exists:", "itemName" in order);
+
+            
+            delete order.daysSinceDelivery;
+
+            console.log(order);
+        }
+
+    </script>
+</body>
+</html>

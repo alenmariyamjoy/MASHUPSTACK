@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="mys"></p>
+    <p id="abso"></p>
+    <p id="srt"></p>
+    <p id="loog"></p>
+    <p id="lgpi"></p>
+    <p id="stml"></p>
+    <p id="mini"></p>
+    <p id="maxi"></p>
+    
+    <input type="text" id="uscore">
+    <button type="button" onclick="game()">click</button>
+   <script>
+    function game(){
+   let mystry = Math.floor(Math.random()*50)+1
+   let userScoe = Number(document.getElementById("uscore").value)
+   document.getElementById("mys").innerHTML = "mystery no :"+ userScoe
+   let ab = Math.abs(mystry-userScoe)
+   document.getElementById("abso").innerHTML = "absolute :"+ab;
+   let sqrot = Math.sqrt(userScoe)
+   //document.getElementById("srt").innerHTML = "square root :"+sqrot
+   console.log("square root :"+sqrot)
+   //let sqlog = Math.log(sqrot)
+   //document.getElementById("loog").innerHTML = "log :"+ sqlog
+   let lpi = Math.log(Math.PI)
+   document.getElementById("lgpi").innerHTML = "log of pi : "+ lpi
+   let mul = "20"*5
+   document.getElementById("stml").innerHTML = "mul of string: "+mul
+    document.getElementById("mini").innerHTML = Math.min(10,20,mystry);
+    document.getElementById("maxi").innerHTML = Math.max(10,20,mystry);
+    }
+   </script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Form</title>
+</head>
+<body>
+
+    <h2>Feedback Form</h2>
+
+    <form id="myForm">
+
+        <label>Name:</label>
+        <input type="text" id="name" required>
+
+        <br><br>
+
+        <label>Feedback:</label>
+        <textarea id="feedback" required></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <h3 id="display"></h3>
+
+    <p id="message"></p>
+
+    <script>
+
+        let form = document.getElementById("myForm");
+        let name = document.getElementById("name");
+        let feedback = document.getElementById("feedback");
+        let display = document.getElementById("display");
+        let message = document.getElementById("message");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            // Display name and feedback
+            display.innerHTML = "Name: " + name.value +
+                                "<br>Feedback: " + feedback.value;
+
+            display.style.color = "black";
+
+            // Confirmation message
+            message.innerHTML = "Thanks for your feedback!";
+            message.style.color = "green";
+
+            // Remove confirmation after 5 seconds
+            setTimeout(function() {
+                message.innerHTML = "";
+            }, 5000);
+
+        });
+
+        // Mouse hover
+        display.addEventListener("mouseover", function() {
+            display.style.color = "blue";
+        });
+
+        // Mouse leaves
+        display.addEventListener("mouseout", function() {
+            display.style.color = "black";
+        });
+
+    </script>
+
+</body>
+</html>

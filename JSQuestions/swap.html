@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="frst"></p>
+    <p id="sec"></p>
+    <p id="fiirst"></p>
+    <p id="seco"></p>
+    <script>
+        let first = Number(prompt("Enter the first no : "));
+        let second = Number(prompt("Enter the second number : "));
+        let temp;
+        document.getElementById("frst").innerHTML = "orginal first no = "+first;
+        document.getElementById("sec").innerHTML = "orginal second no = "+second;
+        temp = first;
+        first = second;
+        second = temp;
+        document.getElementById("fiirst").innerHTML = "swapped first no = "+first;
+        document.getElementById("seco").innerHTML = "swapped second no = "+second;
+    
+    </script>
+</body>
+</html>

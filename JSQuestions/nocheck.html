@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="pos"></p>
+    <p id="zer"></p>
+    <p id="neg"></p>
+    <script>
+        let numbers = Number(prompt("Enter the number : "));
+        if (numbers>0) {
+            document.getElementById("pos").innerHTML = "The number is positive";
+        } else if(numbers==0){
+            document.getElementById("zer").innerHTML = "The number is zero";
+        }else{
+            document.getElementById("neg").innerHTML = "The number is negative"
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="txt" ondblclick="txttoinpu()">Hello World</p>
+    <input type="text" name="" id="inp" onblur="inputotxt()">
+    <script>
+        document.getElementById("inp").style.display = "none"
+        function txttoinpu(){
+           let value = document.getElementById("txt").innerHTML
+           document.getElementById("txt").style.display = "none"
+           document.getElementById("inp").style.display = "inline"
+           document.getElementById("inp").value = value
+           document.getElementById("inp").focus()
+
+        }
+        
+       
+        function inputotxt(){
+            let inpvalue = document.getElementById("inp").value
+             document.getElementById("inp").style.display = "none"
+              document.getElementById("txt").style.display = "inline"
+               document.getElementById("txt").innerHTML = inpvalue;
+                document.getElementById("txt").blur()
+        }
+    </script>
+</body>
+</html>

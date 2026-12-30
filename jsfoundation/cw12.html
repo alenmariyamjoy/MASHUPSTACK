@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Color Change</title>
+</head>
+<body>
+
+    <form id="myForm">
+        <input type="text" id="userInput" placeholder="Enter text">
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="result"></p>
+
+    <script>
+
+        let form = document.getElementById("myForm");
+        let input = document.getElementById("userInput");
+        let para = document.getElementById("result");
+
+        // Form submit event
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            para.innerHTML = input.value;
+            para.style.color = "blue";
+
+        });
+
+        // Mouse hover
+        para.addEventListener("mouseover", function() {
+            para.style.color = "green";
+        });
+
+        // Mouse moves out
+        para.addEventListener("mouseout", function() {
+            para.style.color = "blue";
+        });
+
+    </script>
+
+</body>
+</html>

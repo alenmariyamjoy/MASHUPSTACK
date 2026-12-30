@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+let str1 = "listen";
+let str2 = "silent";
+
+
+str1 = str1.toLowerCase();
+str2 = str2.toLowerCase();
+
+
+let word1 = str1.split("").sort().join("");
+let word2 = str2.split("").sort().join("");
+
+
+if (word1 === word2) {
+    console.log("Anagram");
+} else {
+    console.log("Not Anagram");
+}
+
+    </script>
+</body>
+</html>

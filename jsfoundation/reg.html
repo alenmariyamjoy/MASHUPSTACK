@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="REG"></p>
+
+    
+    <input type="text" id="mail" oninput="regexpression()" >
+    
+    <textarea name="" id="comment"></textarea>
+    <button onclick="xxxxxxxx()"></button><br>
+    <p id="val"></p>
+   
+    <script>
+        // let text;
+        // let isvalid = true;
+        // function regexpression() {
+        //    text = document.getElementById("mail").innerHTML; 
+        //     document.getElementById("REG").innerHTML = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(text);
+            
+
+        //     if (!isvalid) {
+        //          document.getElementById("noval").innerHTML = "the email is valid"
+        //     document.getElementById("noval").style.color = "red"
+        // }else{
+        //     document.getElementById("noval").innerHTML = "the email is notvalid"
+        //     document.getElementById("val").style.color = "green"
+        // }
+        // }
+
+        let msgShow = document.getElementById('val')
+        let inpElem = document.getElementById('mail')
+
+
+        function regexpression(){
+
+            let isValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(inpElem.value)
+            // console.log(isValid);
+            
+
+            if(isValid){
+
+                msgShow.innerHTML="Email is valid"
+                msgShow.style.color="green";
+                // console.log("email is valid");
+
+            } else{
+
+                msgShow.innerHTML="Email is not valid"
+                msgShow.style.color="red";
+                // console.log("email is not valid");
+
+            }
+
+        }
+        
+    </script>
+</body>
+</html>

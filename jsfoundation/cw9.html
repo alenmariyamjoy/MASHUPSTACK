@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <textarea name="textarea" id="comment" oninput="check()"></textarea>
+    <button onclick="chng()">click here</button>
+    <script>   
+    
+    
+    let inelement = document.getElementById('comment')
+   
+
+        function check() {  
+        
+            let iscontain = /\d+/g.test(inelement.value)
+            console.log(iscontain);
+            
+        }
+        function chng() {
+             let text = inelement.value;
+    
+           let change = text.replace(/\d/ig,"NUMBER")
+            console.log(change); 
+        }
+
+
+    </script>
+</body>
+</html>

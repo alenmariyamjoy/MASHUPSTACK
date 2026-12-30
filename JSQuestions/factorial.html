@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="fac"></p>
+    <p></p>
+    <script>
+        let num = Number(prompt("Enter the number : "));
+        let fact = 1;
+        if (num<0) {
+            console.log("there is no factorial for negative nos");
+            
+        } else if (num===0) {
+            console.log("the factorial of 0 is 1");
+            
+        }else{
+          for(i=1;i<=num;i++){
+            fact*=i;
+          }  
+        
+
+        document.getElementById("fac").innerHTML = `The ${number} factorila is = `+fact;
+        }
+        
+    </script>
+</body>
+</html>

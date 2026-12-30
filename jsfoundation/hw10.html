@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="messa"></p>
+
+<script>
+
+try {
+
+    let person = '{"name":"kevin","email":"kevin@gmail.com","message":"Thank you for your service"}';
+
+    // Convert JSON string into JavaScript object
+    let jobject = JSON.parse(person);
+
+    // Named arrow function
+    let checkFeedback = (feedback) => {
+
+        if (feedback.toLowerCase().includes("thank")) {
+            return "Positive feedback received";
+        } 
+        else {
+            return "Feedback noted";
+        }
+
+    };
+
+    // Call the function
+    let result = checkFeedback(jobject.message);
+
+    // Display result
+    document.getElementById("messa").innerHTML = result;
+
+}
+catch (error) {
+
+    document.getElementById("messa").innerHTML = "Invalid JSON input";
+
+}
+
+</script>
+
+</body>
+</html>

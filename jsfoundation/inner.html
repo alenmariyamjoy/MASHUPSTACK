@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Events</title>
+</head>
+<body>
+
+    <h2>JavaScript DOM Practice</h2>
+
+    
+    <button onclick="hello()">Hello World</button>
+
+    <hr>
+
+    <p class="message">Welcome to JavaScript!</p>
+    <button onclick="changeText()">Change Text</button>
+
+    <hr>
+
+    <button onclick="changeColor()">Change Color</button>
+
+    <hr>
+
+    <a href="https://www.google.com" class="mylink">
+        Visit Google
+    </a>
+    <br><br>
+
+    <button onclick="changeLink()">Change Link</button>
+
+    <hr>
+
+    <div class="content"></div>
+
+   
+
+
+    <script>
+
+        function hello() {
+            alert("Hello World!");
+        }
+
+        function changeText() {
+            document.querySelector(".message").innerHTML =
+            "This is another paragraph!";
+        }
+
+        function changeColor() {
+            document.querySelector(".message").style.color = "red";
+        }
+
+        function changeLink() {
+            document.querySelector(".mylink").href =
+            "https://www.youtube.com";
+
+            document.querySelector(".mylink").innerHTML =
+            "Visit YouTube";
+        }
+
+        
+
+    </script>
+
+</body>
+</html>

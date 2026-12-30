@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let array1 = [3,7,9,4,1];
+        let highest = 0;
+        for(let i=0;i<=array1.length-3;i++){
+            let reslt1 = (array1[i]+array1[i+1]+array1[i+2]);
+            console.log(reslt1);
+            
+            if (highest<reslt1) {
+                highest = reslt1  
+            }
+        }
+        
+        console.log("the highest no is "+highest);
+    </script>
+</body>
+</html>

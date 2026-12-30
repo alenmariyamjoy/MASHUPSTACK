@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para" ondblclick="toInput()">Hello world</p>
+    <input type="text" name="" id="inp" >
+
+    <script>
+
+        document.getElementById('inp').style.display="none"
+
+       function toInput(){
+        let paraData = document.getElementById('para').innerHTML
+        document.getElementById('para').style.display="none"
+        document.getElementById('inp').style.display="inline"
+        document.getElementById('inp').value=paraData
+        document.getElementById('inp').focus()
+       }
+        
+    </script>
+
+</body>
+</html>
